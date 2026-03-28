@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\League.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:League.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Player.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:Player.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Club.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:Club.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Official.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:Official.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Transfer.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:Transfer.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\FinancialTransaction.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:FinancialTransaction.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\PlayerHistory.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:PlayerHistory.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Contract.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:Contract.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\ManageFunction.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:ManageFunction.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\ComplexQuery.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:ComplexQuery.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C96E926-E267-4B4A-9790-2F8647745C2B}|FinalProjectSPTMS.vcxproj|solutionrelative:main.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "main.h",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\main.h",
+              "RelativeDocumentMoniker": "main.h",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\main.h",
+              "RelativeToolTip": "main.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-12-09T21:31:57.55Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "main.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\main.c",
+              "RelativeDocumentMoniker": "main.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\main.c",
+              "RelativeToolTip": "main.c",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAIgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T21:31:43.073Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Player.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Player.c",
+              "RelativeDocumentMoniker": "Player.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Player.c",
+              "RelativeToolTip": "Player.c",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAIwJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:07:24.058Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Club.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Club.c",
+              "RelativeDocumentMoniker": "Club.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Club.c",
+              "RelativeToolTip": "Club.c",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAIwN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:05:29.711Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Official.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Official.c",
+              "RelativeDocumentMoniker": "Official.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Official.c",
+              "RelativeToolTip": "Official.c",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAIwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:16:12.493Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "League.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\League.c",
+              "RelativeDocumentMoniker": "League.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\League.c",
+              "RelativeToolTip": "League.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:05:21.575Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Transfer.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Transfer.c",
+              "RelativeDocumentMoniker": "Transfer.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Transfer.c",
+              "RelativeToolTip": "Transfer.c",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAIwIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:06:46.643Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FinancialTransaction.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\FinancialTransaction.c",
+              "RelativeDocumentMoniker": "FinancialTransaction.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\FinancialTransaction.c",
+              "RelativeToolTip": "FinancialTransaction.c",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAIwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:06:27.537Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlayerHistory.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\PlayerHistory.c",
+              "RelativeDocumentMoniker": "PlayerHistory.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\PlayerHistory.c",
+              "RelativeToolTip": "PlayerHistory.c",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAIwJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:07:00.225Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Contract.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Contract.c",
+              "RelativeDocumentMoniker": "Contract.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\Contract.c",
+              "RelativeToolTip": "Contract.c",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAIwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:05:42.319Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ComplexQuery.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\ComplexQuery.c",
+              "RelativeDocumentMoniker": "ComplexQuery.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\ComplexQuery.c",
+              "RelativeToolTip": "ComplexQuery.c",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:06:13.557Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManageFunction.c",
+              "DocumentMoniker": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\ManageFunction.c",
+              "RelativeDocumentMoniker": "ManageFunction.c",
+              "ToolTip": "D:\\SEM_3\\Relational Database\\FinalProjectSPTMS\\ManageFunction.c",
+              "RelativeToolTip": "ManageFunction.c",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAAAOEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2024-12-09T22:05:07.738Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Sem 3\FinalProjectSPTMS\FinalProjectSPTMS\main.c(75,13): warning C4013: 'executeComplexQuery' undefined; assuming extern returning int
+  FinalProjectSPTMS.vcxproj -> C:\Sem 3\FinalProjectSPTMS\FinalProjectSPTMS\x64\Debug\FinalProjectSPTMS.exe
